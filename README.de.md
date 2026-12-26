@@ -1,5 +1,7 @@
 # dora
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 [English](README.md) · [中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.kr.md) · [Français](README.fr.md) · [Español](README.es.md) · Deutsch
 
 > Entdecke und probiere automatisch neue Community-Skills aus, ohne deinen Workflow zu unterbrechen.
@@ -149,4 +151,4 @@ dora install [platform]        Plattform automatisch erkennen oder angeben
 
 ## License
 
-MIT
+MIT + No Capture License (MITNC-1.1). See [LICENSE](LICENSE).
